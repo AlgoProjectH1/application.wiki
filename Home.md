@@ -10,7 +10,7 @@ WORKFLOW
 7. Send build result on Slack
 8. Deploy on heroku
 
-BUILD
+BUILD TRAVIS
 ============
 
 ```yml
