@@ -9,3 +9,18 @@ WORKFLOW
 6. Run build with Travis CI
 7. Send build result on Slack
 8. Deploy on heroku
+
+BUILD
+============
+
+```yml
+before_build
+    - git remote add heroku
+    - npm install
+    - set database_tests credentials
+build
+    - gulp tests
+build_succeed
+    - set database_prod credentials
+    - git commit -am "Update"
+    - git push heroku
